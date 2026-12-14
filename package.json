@@ -1,0 +1,42 @@
+{
+  "name": "@brajesh31-dev/monsoon-terminal-ui",
+  "version": "1.0.0",
+  "description": "Fictional commuter-terminal dispatch and transfer controls",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/monsoon-terminal-ui.git"
+  },
+  "exports": {
+    ".": "./monsoon-terminal-ui.js",
+    "./dispatch-queue": "./dispatch-queue/dispatch-queue.js",
+    "./connection-margin": "./connection-margin/connection-margin.js",
+    "./platform-switch": "./platform-switch/platform-switch.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "scripts": {
+    "test": "node --test tests/contracts.test.mjs",
+    "build": "node tools/build.mjs",
+    "test:packages": "node tools/verify-packages.mjs",
+    "test:browser": "node tools/browser-test.mjs"
+  },
+  "files": [
+    "monsoon-terminal-ui.js",
+    "LICENSE",
+    "README.md",
+    "dispatch-queue/dispatch-queue.js",
+    "connection-margin/connection-margin.js",
+    "platform-switch/platform-switch.js"
+  ]
+}
