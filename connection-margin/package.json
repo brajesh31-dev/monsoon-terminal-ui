@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/monsoon-terminal-ui-connection-margin",
+  "version": "1.0.0",
+  "description": "Compare time before departure and walking time against a fixed fictional buffer.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/monsoon-terminal-ui.git",
+    "directory": "connection-margin"
+  },
+  "exports": {
+    ".": "./connection-margin.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "connection-margin.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
