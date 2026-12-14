@@ -1,0 +1,7 @@
+# Monsoon Terminal UI
+
+Three original kite-workshop browser controls.
+
+- [Dispatch Queue](dispatch-queue/README.md): Insert, reorder and dispatch example services with split-flap feedback.
+- [Connection Margin](connection-margin/README.md): Compare time before departure and walking time against a fixed fictional buffer.
+- [Platform Switch](platform-switch/README.md): Stage a platform without changing the confirmed platform, then apply or cancel.
