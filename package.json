@@ -9,6 +9,7 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/monsoon-terminal-ui.git"
   },
+  "homepage": "https://brajesh31-dev.github.io/monsoon-terminal-ui/",
   "exports": {
     ".": "./monsoon-terminal-ui.js",
     "./dispatch-queue": "./dispatch-queue/dispatch-queue.js",
@@ -34,6 +35,7 @@
   "files": [
     "monsoon-terminal-ui.js",
     "LICENSE",
+    "NOTICE",
     "README.md",
     "dispatch-queue/dispatch-queue.js",
     "connection-margin/connection-margin.js",
