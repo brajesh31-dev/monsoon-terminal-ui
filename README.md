@@ -2,6 +2,18 @@
 
 **A small dispatch desk set behind rain-streaked station glass.** Its split-flap board responds to a real ordered queue: insert a service, change its order, or dispatch the head so the next train becomes Ready.
 
+[Live gallery](https://brajesh31-dev.github.io/monsoon-terminal-ui/) · [Architecture](docs/ARCHITECTURE.md) · [Accessibility](ACCESSIBILITY.md) · [Release checklist](RELEASE.md)
+
+## Contents
+
+- [Controls](#controls)
+- [Quickstart](#quickstart)
+- [Install from GitHub Packages](#install-from-github-packages)
+- [Interaction and APIs](docs/INTERACTION.md)
+- [Artwork and fictional data](NOTICE)
+
+## Controls
+
 | Control | Element | Use |
 | --- | --- | --- |
 | [Dispatch Queue](dispatch-queue/README.md) | `<monsoon-dispatch-queue>` | Insert, reorder and dispatch example services with split-flap feedback. |
@@ -9,6 +21,8 @@
 | [Platform Switch](platform-switch/README.md) | `<monsoon-platform-switch>` | Stage a platform without changing the confirmed platform, then apply or cancel. |
 
 ![Real Chromium samples of the dispatch board before, at contact, and after insertion](docs/visuals/dispatch-study.png)
+
+## Quickstart
 
 Serve with `python3 -m http.server 8000 --bind 127.0.0.1`, open the root or `/dispatch-queue/`. Sample trains are fictional: this package is not connected to rail systems or live departures.
 
@@ -21,4 +35,16 @@ Use Up and Down to reorder with the keyboard, or drag a grip. Each flip takes up
 
 [Interaction and APIs](docs/INTERACTION.md) · [Verification](docs/VERIFICATION.md)
 
-Browser modules only. No hosted GitHub, Pages or npm publication is claimed. Use `npm pack ./dispatch-queue --ignore-scripts` for a local independent pack; the umbrella registers all three. Original artwork and code © 2026 Brajesh Kumar, [MIT](LICENSE).
+Use `npm pack ./dispatch-queue --ignore-scripts` for an independent local archive.
+
+## Install from GitHub Packages
+
+Authenticate the `@brajesh31-dev` scope for GitHub Packages, then install the standalone tool you need:
+
+~~~sh
+npm install @brajesh31-dev/monsoon-terminal-ui-dispatch-queue
+npm install @brajesh31-dev/monsoon-terminal-ui-connection-margin
+npm install @brajesh31-dev/monsoon-terminal-ui-platform-switch
+~~~
+
+The alternative umbrella `@brajesh31-dev/monsoon-terminal-ui` registers all three. Import client-side in the browser. Public npm is separate. Original artwork and code © 2026 Brajesh Kumar, [MIT](LICENSE).
