@@ -30,4 +30,4 @@ Repeat input checks with keyboard, touch at a narrow width, and the operating sy
 
 ## Submit for review
 
-Use one changed file per meaningful commit. Include the exact demo route, reproduction or intended behavior, and which checks you ran. Link the actual evidence rather than assuming a screenshot proves accessibility. Report a browser or integration failure using the [terminal issue form](.github/ISSUE_TEMPLATE/terminal.yml). Report possible vulnerabilities privately using [SECURITY.md](SECURITY.md). See [RELEASE.md](RELEASE.md) for release gates; a pull request or local test does not itself authorize publishing.
+Use one changed file per meaningful commit. Include the exact demo route, reproduction or intended behavior, and which checks you ran. Link the actual evidence rather than assuming a screenshot proves accessibility. Report a browser or integration failure using the [terminal issue form](https://github.com/brajesh31-dev/monsoon-terminal-ui/issues/new/choose). Report possible vulnerabilities privately using [SECURITY.md](SECURITY.md). See [RELEASE.md](RELEASE.md) for release gates; a pull request or local test does not itself authorize publishing.
